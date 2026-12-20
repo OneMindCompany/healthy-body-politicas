@@ -25,6 +25,9 @@ legal.
 | `terminos.html` | Términos de uso, en español y en inglés. GitHub Pages los sirve en `/terminos`. |
 | `.nojekyll` | Sirve los archivos tal cual, sin procesarlos con Jekyll. |
 
+> **No se promueve a `main` mientras quede algún `[PENDIENTE` o `[PENDING`** en las páginas: `main` es lo que
+> ven los usuarios. Se publica antes que la primera versión de las apps con cuenta (RN-81-42).
+
 ## Particularidades de este repo
 
 Ninguna: `repositorios-onemind` contempla el sufijo `-politicas` (§2) con estas dos particularidades:
